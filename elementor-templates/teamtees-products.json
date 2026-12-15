@@ -1,0 +1,177 @@
+{
+ "version": "0.4",
+ "title": "TeamTees Products",
+ "type": "page",
+ "page_settings": {
+  "template": "default"
+ },
+ "content": [
+  {
+   "id": "ecbc204",
+   "elType": "section",
+   "isInner": false,
+   "settings": {
+    "layout": "full_width",
+    "gap": "no",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "42b0fe2",
+     "elType": "column",
+     "isInner": false,
+     "settings": {
+      "_column_size": 100,
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "fe69f26",
+       "elType": "widget",
+       "widgetType": "tt_page_hero",
+       "settings": {
+        "label": "Products",
+        "title": "Corporate polos,",
+        "title_hl": "made to order.",
+        "text": "Solid polo T-shirts in Cotton Pique or Mars Pique, customised with your logo. Sizes S to XXXL, 50 to 2,500 pieces per order.",
+        "b1": "Get a quote",
+        "b1_link": "#quote",
+        "b2": "See 26 shades",
+        "b2_link": "#shades",
+        "alt": "Folded polo T-shirts in different colours",
+        "caption": "26 shades",
+        "scheme": "cream"
+       },
+       "elements": []
+      },
+      {
+       "id": "c7dc32d",
+       "elType": "widget",
+       "widgetType": "tt_cards",
+       "settings": {
+        "shd_num": "01",
+        "shd_label": "Polo range",
+        "shd_right": "Two fabrics, one standard",
+        "title": "Pick your",
+        "title_hl": "polo.",
+        "lead": "Both fabrics are comfortable and breathable. Mars Pique adds easy care.",
+        "cols": "3",
+        "numbers": "yes",
+        "scheme": "sand",
+        "items": [
+         {
+          "tag": "Fabric A",
+          "title": "Cotton Pique polo",
+          "text": "Comfortable and breathable cotton pique.",
+          "list": "Sizes S to XXXL\n26 shades on the fabric card\nYour logo from approved artwork",
+          "link_text": "Get a quote",
+          "link": "#quote",
+          "_id": "194545f"
+         },
+         {
+          "tag": "Fabric B · easy-care",
+          "title": "Mars Pique polo",
+          "text": "Polyester pique: comfortable, breathable and wrinkle-free.",
+          "list": "Sizes S to XXXL\n26 shades on the fabric card\nYour logo from approved artwork",
+          "link_text": "Get a quote",
+          "link": "#quote",
+          "_id": "2134a53"
+         },
+         {
+          "tag": "Your brand",
+          "title": "Logo customisation",
+          "text": "We coordinate logo application based on your approved artwork and the selected garment.",
+          "list": "Matched to the chosen polo\nChecked before packing\nSpecs kept for repeat orders",
+          "link_text": "Send your logo",
+          "link": "#quote",
+          "hl": "yes",
+          "_id": "3a07537"
+         }
+        ]
+       },
+       "elements": []
+      },
+      {
+       "id": "f115f54",
+       "elType": "widget",
+       "widgetType": "tt_fabric",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "3f97dca",
+       "elType": "widget",
+       "widgetType": "tt_shades",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "b21a848",
+       "elType": "widget",
+       "widgetType": "tt_cards",
+       "settings": {
+        "shd_num": "05",
+        "shd_label": "Who orders",
+        "shd_right": "Teams across India",
+        "title": "Made for",
+        "title_hl": "every team.",
+        "lead": "",
+        "cols": "4",
+        "numbers": "",
+        "scheme": "white",
+        "items": [
+         {
+          "tag": "Corporate and staff",
+          "title": "Staff",
+          "text": "Polo T-shirts for employee teams, departments and customer-facing staff.",
+          "_id": "c4df41d"
+         },
+         {
+          "tag": "Events and groups",
+          "title": "Events",
+          "text": "Polo T-shirt supply for events, clubs, associations and organised teams.",
+          "_id": "fc60f7a"
+         },
+         {
+          "tag": "Multi-location",
+          "title": "Branches",
+          "text": "Branch-wise requirements and repeat or replenishment orders.",
+          "_id": "273f4a7"
+         },
+         {
+          "tag": "Order coordination",
+          "title": "One contact",
+          "text": "Sourcing, customisation, quality checking, packing and dispatch through one contact.",
+          "_id": "6e16147"
+         }
+        ]
+       },
+       "elements": []
+      },
+      {
+       "id": "90ef6ea",
+       "elType": "widget",
+       "widgetType": "tt_quote",
+       "settings": {},
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

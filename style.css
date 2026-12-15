@@ -1,0 +1,16 @@
+/*
+Theme Name: TeamTees
+Theme URI: https://www.teamtees.in/
+Author: TeamTees
+Description: TeamTees corporate polo theme. The scroll-driven video landing page rebuilt as 14 drag-and-drop Elementor widgets (video hero, sideways cards, shade card, industries, process, FAQ, order sheet, 3D polo rail), one-click Home page setup, Theme Builder locations (header, footer, single, archive), WooCommerce support, global colors/fonts synced to Elementor, and built-in SEO / LLM-ready output (schema, llms.txt).
+Version: 1.6.1
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: teamtees
+Tags: elementor, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, translation-ready, e-commerce, accessibility-ready
+*/
+
+/* All theme styling lives in assets/css/main.css (enqueued with versioning). */

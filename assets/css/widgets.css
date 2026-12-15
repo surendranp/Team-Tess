@@ -1,0 +1,26 @@
+/* Custom Elementor widget styles; loaded only on pages that use these widgets. */
+
+/* Hero */
+.tw-hero { padding: clamp(3rem, 8vw, 7rem) 1.5rem; background: var(--e-global-color-secondary, #0f172a); color: #fff; }
+.tw-hero__inner { max-width: 860px; margin-inline: auto; }
+.tw-hero__eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; font-weight: 700; color: var(--e-global-color-accent, #f59e0b); margin-bottom: .75rem; }
+.tw-hero__title { color: inherit; margin-bottom: .5em; }
+.tw-hero__desc { font-size: 1.15rem; opacity: .9; max-width: 60ch; margin-inline: auto; margin-bottom: 1.5rem; }
+.tw-hero[style*="left"] .tw-hero__desc { margin-inline: 0; }
+
+/* FAQ */
+.tw-faq details { border: 1px solid var(--c-border, #e2e8f0); border-radius: 8px; margin-bottom: .75rem; background: #fff; }
+.tw-faq summary { cursor: pointer; padding: 1rem 1.25rem; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+.tw-faq summary::-webkit-details-marker { display: none; }
+.tw-faq summary::after { content: "+"; font-size: 1.4rem; line-height: 1; transition: transform .2s; }
+.tw-faq details[open] summary::after { content: "\2212"; }
+.tw-faq__answer { padding: 0 1.25rem 1.25rem; }
+
+/* Product grid */
+.tw-products { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tw-product__link { text-decoration: none; color: inherit; display: block; }
+.tw-product__img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 8px; display: block; }
+.tw-product__title { font-size: 1rem; margin: .75rem 0 .25rem; }
+.tw-product__price { display: block; font-weight: 700; margin-bottom: .75rem; color: var(--e-global-color-primary, #2563eb); }
+@media (max-width: 1024px) { .tw-products { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) { .tw-products { grid-template-columns: 1fr; } }

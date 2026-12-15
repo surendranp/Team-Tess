@@ -1,0 +1,131 @@
+{
+ "version": "0.4",
+ "title": "TeamTees Home",
+ "type": "page",
+ "page_settings": {
+  "template": "default"
+ },
+ "content": [
+  {
+   "id": "d59a18a",
+   "elType": "section",
+   "isInner": false,
+   "settings": {
+    "layout": "full_width",
+    "gap": "no",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "c8e87c1",
+     "elType": "column",
+     "isInner": false,
+     "settings": {
+      "_column_size": 100,
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "e1ca47a",
+       "elType": "widget",
+       "widgetType": "tt_hero",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "6e054b7",
+       "elType": "widget",
+       "widgetType": "tt_marquee",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "ee45a56",
+       "elType": "widget",
+       "widgetType": "tt_why",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "9486a70",
+       "elType": "widget",
+       "widgetType": "tt_supply",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "7f1aacd",
+       "elType": "widget",
+       "widgetType": "tt_fabric",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "3bde3ab",
+       "elType": "widget",
+       "widgetType": "tt_shades",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "8df939f",
+       "elType": "widget",
+       "widgetType": "tt_industries",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "5aadbcb",
+       "elType": "widget",
+       "widgetType": "tt_process",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "a98d4ff",
+       "elType": "widget",
+       "widgetType": "tt_faq",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "3165a9e",
+       "elType": "widget",
+       "widgetType": "tt_video_cta",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "78644bd",
+       "elType": "widget",
+       "widgetType": "tt_quote",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "ec7735d",
+       "elType": "widget",
+       "widgetType": "tt_rail",
+       "settings": {},
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

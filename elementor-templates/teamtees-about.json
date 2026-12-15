@@ -1,0 +1,133 @@
+{
+ "version": "0.4",
+ "title": "TeamTees About",
+ "type": "page",
+ "page_settings": {
+  "template": "default"
+ },
+ "content": [
+  {
+   "id": "c9e7961",
+   "elType": "section",
+   "isInner": false,
+   "settings": {
+    "layout": "full_width",
+    "gap": "no",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "36293a0",
+     "elType": "column",
+     "isInner": false,
+     "settings": {
+      "_column_size": 100,
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "3903472",
+       "elType": "widget",
+       "widgetType": "tt_page_hero",
+       "settings": {
+        "label": "About TeamTees",
+        "title": "Your uniforms,",
+        "title_hl": "one contact.",
+        "text": "TeamTees is a corporate apparel sourcing and supply partner in Tiruppur, Tamil Nadu. We supply customised polo T-shirts to businesses, institutions and teams across India.",
+        "b1": "Get a quote",
+        "b1_link": "{quote}",
+        "b2": "See our products",
+        "b2_link": "{products}",
+        "alt": "A team in matching navy polo T-shirts",
+        "caption": "Tiruppur, Tamil Nadu",
+        "scheme": "cream"
+       },
+       "elements": []
+      },
+      {
+       "id": "7c69a9c",
+       "elType": "widget",
+       "widgetType": "tt_split",
+       "settings": {
+        "shd_num": "01",
+        "shd_label": "Who we are",
+        "shd_right": "Tiruppur",
+        "title": "Sourced in",
+        "title_hl": "India’s knitwear hub.",
+        "text": "<p>Tiruppur is India’s knitwear and garment-sourcing hub. TeamTees works with this ecosystem to find the right polo for each brief, then coordinates sourcing, logo customisation, quality checking, packing and dispatch.</p><p>You deal with one contact from the first brief to the final dispatch, so uniforms stay the easiest thing on your list.</p>",
+        "chips": "Sourcing, Logo customisation, Quality checks, Packing, Dispatch",
+        "alt": "Polo T-shirts with a logo, thread spools and labels",
+        "scheme": "white"
+       },
+       "elements": []
+      },
+      {
+       "id": "6ee5504",
+       "elType": "widget",
+       "widgetType": "tt_why",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "f31ebb9",
+       "elType": "widget",
+       "widgetType": "tt_split",
+       "settings": {
+        "shd_num": "02",
+        "shd_label": "How we help",
+        "shd_right": "Repeat and multi-location orders",
+        "title": "Built for",
+        "title_hl": "repeat orders.",
+        "text": "<p>Branch-wise requirements and repeat or replenishment orders are supported. Product, logo and size specifications can be kept on file to simplify future orders.</p>",
+        "chips": "Branch-wise orders, Specs kept on file, 50 – 2,500 pieces",
+        "alt": "Polo T-shirts folded and sorted by size",
+        "rev": "yes",
+        "scheme": "sand",
+        "b1": "Talk to us",
+        "b1_link": "{contact}"
+       },
+       "elements": []
+      },
+      {
+       "id": "ca987ba",
+       "elType": "widget",
+       "widgetType": "tt_process",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "9070f40",
+       "elType": "widget",
+       "widgetType": "tt_industries",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "91842ce",
+       "elType": "widget",
+       "widgetType": "tt_video_cta",
+       "settings": {
+        "btn_link": "{quote}"
+       },
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

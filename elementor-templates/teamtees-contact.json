@@ -1,0 +1,85 @@
+{
+ "version": "0.4",
+ "title": "TeamTees Contact",
+ "type": "page",
+ "page_settings": {
+  "template": "default"
+ },
+ "content": [
+  {
+   "id": "50a4e5d",
+   "elType": "section",
+   "isInner": false,
+   "settings": {
+    "layout": "full_width",
+    "gap": "no",
+    "padding": {
+     "unit": "px",
+     "top": "0",
+     "right": "0",
+     "bottom": "0",
+     "left": "0",
+     "isLinked": true
+    }
+   },
+   "elements": [
+    {
+     "id": "5a189f2",
+     "elType": "column",
+     "isInner": false,
+     "settings": {
+      "_column_size": 100,
+      "padding": {
+       "unit": "px",
+       "top": "0",
+       "right": "0",
+       "bottom": "0",
+       "left": "0",
+       "isLinked": true
+      }
+     },
+     "elements": [
+      {
+       "id": "815f7ad",
+       "elType": "widget",
+       "widgetType": "tt_page_hero",
+       "settings": {
+        "label": "Contact",
+        "title": "Let’s outfit",
+        "title_hl": "your team.",
+        "text": "Tell us the quantity, sizes, fabric and delivery date. Send your logo on WhatsApp or email and we reply with a quotation.",
+        "b1": "WhatsApp us",
+        "b1_link": "https://wa.me/918072539240",
+        "b2": "Email us",
+        "b2_link": "mailto:teamtees.custom@gmail.com",
+        "scheme": "dark"
+       },
+       "elements": []
+      },
+      {
+       "id": "f2a2b70",
+       "elType": "widget",
+       "widgetType": "tt_contact",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "daa1ad7",
+       "elType": "widget",
+       "widgetType": "tt_quote",
+       "settings": {},
+       "elements": []
+      },
+      {
+       "id": "d9e59b2",
+       "elType": "widget",
+       "widgetType": "tt_faq",
+       "settings": {},
+       "elements": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
